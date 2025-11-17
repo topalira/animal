@@ -138,7 +138,7 @@ int main()
 	obj3.Eat();
 	obj3.Move();
 	obj3.Print();
-	Parrot obj4("macaw зarrot", "omnivorous", 50, 1.9, "yes");
+	Parrot obj4("macaw зarrot", "omnivorous", 50, 1.9, true);
 	obj4.Eat();
 	obj4.Move();
 	obj4.Print();
